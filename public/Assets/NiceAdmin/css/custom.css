@@ -1,0 +1,25 @@
+:root {
+    --primary-color: #0d6efd; /* Warna Biru Profesional */
+    --secondary-color: #2c3e50;
+}
+
+/* Styling Sidebar & Header */
+.header { background-color: var(--secondary-color) !important; }
+.sidebar { background-color: var(--secondary-color) !important; border-right: 2px solid var(--primary-color); }
+
+.sidebar-nav .nav-link { color: rgba(255,255,255,0.7) !important; }
+.sidebar-nav .nav-link.active, .sidebar-nav .nav-link:hover { color: white !important; background: var(--primary-color) !important; }
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://source.unsplash.com/1600x900/?office');
+    background-size: cover;
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+}
+
+/* Card Styling */
+.card { border: none; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: 0.3s; }
+.card:hover { transform: translateY(-5px); }
+.card-title { color: var(--secondary-color); font-weight: bold; border-bottom: 2px solid var(--primary-color); padding-bottom: 10px; display: inline-block; }
